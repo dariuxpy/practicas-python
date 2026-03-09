@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h2 class="text-xl font-bold mb-4">Detalle del Empleado</h2>
+
+<div class="bg-white p-6 shadow rounded">
+    <p><strong>Nombre:</strong> {{ empleado.nombre }}</p>
+    <p><strong>Apellido:</strong> {{ empleado.apellido }}</p>
+    <p><strong>Cédula:</strong> {{ empleado.cedula }}</p>
+    <p><strong>Email:</strong> {{ empleado.email }}</p>
+    <p><strong>Teléfono:</strong> {{ empleado.telefono }}</p>
+    <p><strong>Dirección:</strong> {{ empleado.direccion }}</p>
+</div>
+
+<a href="{{ url_for('index') }}" class="mt-4 inline-block bg-blue-500 text-white px-4 py-2 rounded">Volver</a>
+
+{% endblock %}
